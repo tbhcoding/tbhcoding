@@ -7,7 +7,6 @@
 
 <p align="center">
   I build ML models and the backends that put them to work.<br>
-  Lately: teaching a CNN to read pork pH from six bands of light, and building the API behind my hydroponics startup.
 </p>
 
 <!-- Contact row: fill in both links, then delete these two comment lines.
